@@ -1,0 +1,45 @@
+create database imagens;
+use imagens;
+
+create table bicicletas(
+	idbike int primary key,
+    tipobike varchar(50),
+    arobike int,
+    diasbike int
+);
+
+create table ciclista(
+	idciclista int primary key,
+    nomeciclista varchar(50),
+    nivelciclista varchar(50),
+    idadeciclista int
+);
+
+create table equipamento(
+	idequip int primary key,
+    itemequip varchar(50),
+    tamanhoequip varchar(5),
+    qtdequip int
+);
+
+create table mascara(
+	idmask int primary key,
+    tipomask varchar(50),
+    materialmask varchar(50),
+    alturamask float
+);
+
+create table artesao(
+	idart int primary key,
+    nomeart varchar(50),
+    regiaoart varchar(10),
+    anosexpart int
+);
+
+create table exposicao(
+	idex int primary key,
+    acervoex varchar(50),
+    visitanteex varchar(15),
+    duracaoex int
+);
+
